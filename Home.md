@@ -9,8 +9,8 @@ _Inspired from the [@haldar.mahesh article](https://medium.com/@haldar.mahesh/re
 ### [DELETE](https://github.com/rbalet/api-opinionated/wiki/http-methods#delete)
 
 ## [HTTP response status code](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code)
-### [1xx : Informational](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#)
-### [2xx : Success](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#)
-### [3xx : Redirection](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#)
-### [4xx : Client error](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#)
-### [5xx : Server error](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#)
+### [1xx : Informational](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#1xx--informational)
+### [2xx : Success](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#2xx--sucess)
+### [3xx : Redirection](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#3xx--redirection)
+### [4xx : Client error](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#4xx--client-error)
+### [5xx : Server error](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#5xx--server-error)
