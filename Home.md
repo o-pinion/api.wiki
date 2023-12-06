@@ -18,4 +18,6 @@ _Inspired from the [@haldar.mahesh article](https://medium.com/@haldar.mahesh/re
 ## [Json response](https://github.com/rbalet/api-opinionated/wiki/json-response)
 ### [Response](https://github.com/rbalet/api-opinionated/wiki/json-response#response)
 ### [Attributes](https://github.com/rbalet/api-opinionated/wiki/json-response#attributes)
-### [JSON Structure & Reserved Property Names](https://github.com/rbalet/api-opinionated/wiki/json-response#response)
+### [JSON Structure & Reserved Property Names](https://github.com/rbalet/api-opinionated/wiki/json-response#json-structure--reserved-property-names)
+
+## [Searching sorting filtering & pagination](https://github.com/rbalet/api-opinionated/wiki/searching-sorting-filtering-pagination)
