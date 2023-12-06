@@ -1,6 +1,6 @@
 _The URL is a sentence, where resources are nouns and hTTP methods are verbes_
 
-## Get
+## GET
 * Requests data from the resource and should **not** produce **any side effects**.
 ```javascript
 GET /companies/3/employees // returns list of all employees from company 3
