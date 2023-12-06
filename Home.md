@@ -1,4 +1,4 @@
-_Inspired from [@haldar.mahesh article](https://medium.com/@haldar.mahesh/restful-api-designing-guidelines-the-best-practices-60e1d954e7c9)_
+_Inspired from the [@haldar.mahesh article](https://medium.com/@haldar.mahesh/restful-api-designing-guidelines-the-best-practices-60e1d954e7c9)_
 
 ## [Endpoints](https://github.com/rbalet/api-opinionated/wiki/endpoints)
 ## [Http-methods](https://github.com/rbalet/api-opinionated/wiki/http-methods)
