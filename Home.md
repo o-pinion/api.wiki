@@ -21,3 +21,7 @@ _Inspired from the [@haldar.mahesh article](https://medium.com/@haldar.mahesh/re
 ### [JSON Structure & Reserved Property Names](https://github.com/rbalet/api-opinionated/wiki/json-response#json-structure--reserved-property-names)
 
 ## [Searching sorting filtering & pagination](https://github.com/rbalet/api-opinionated/wiki/searching-sorting-filtering-pagination)
+### [Sorting](https://github.com/rbalet/api-opinionated/wiki/searching-sorting-filtering-pagination#sorting)
+### [Filtering](https://github.com/rbalet/api-opinionated/wiki/searching-sorting-filtering-pagination#filtering)
+### [Searching](https://github.com/rbalet/api-opinionated/wiki/searching-sorting-filtering-pagination#searching)
+### [Pagination](https://github.com/rbalet/api-opinionated/wiki/searching-sorting-filtering-pagination#pagination)
