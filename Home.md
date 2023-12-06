@@ -2,7 +2,7 @@ _Inspired from the [@haldar.mahesh article](https://medium.com/@haldar.mahesh/re
 
 ## [Endpoints](https://github.com/rbalet/api-opinionated/wiki/endpoints)
 
-## [Http-methods](https://github.com/rbalet/api-opinionated/wiki/http-methods)
+## [Http methods](https://github.com/rbalet/api-opinionated/wiki/http-methods)
 ### [GET](https://github.com/rbalet/api-opinionated/wiki/http-methods#get)
 ### [POST](https://github.com/rbalet/api-opinionated/wiki/http-methods#post)
 ### [PUT](https://github.com/rbalet/api-opinionated/wiki/http-methods#put)
@@ -14,3 +14,8 @@ _Inspired from the [@haldar.mahesh article](https://medium.com/@haldar.mahesh/re
 ### [3xx : Redirection](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#3xx--redirection)
 ### [4xx : Client error](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#4xx--client-error)
 ### [5xx : Server error](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#5xx--server-error)
+
+## [Json response](https://github.com/rbalet/api-opinionated/wiki/json-response)
+### [Response](https://github.com/rbalet/api-opinionated/wiki/json-response#response)
+### [Attributes](https://github.com/rbalet/api-opinionated/wiki/json-response#attributes)
+### [JSON Structure & Reserved Property Names](https://github.com/rbalet/api-opinionated/wiki/json-response#response)
