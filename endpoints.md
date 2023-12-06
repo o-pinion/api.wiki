@@ -4,7 +4,7 @@
 * `DELETE /companies/34` -> delete company 34
  
 
-### Resources under a resource
+## Resources under a resource
 * `GET /companies/3/employees` -> get the list of all employees from company 3
 * `GET /companies/3/employees/45` -> get the details of employee 45, who belongs to company 3
 * `DELETE /companies/3/employees/45` -> delete employee 45, who belongs to company 3
