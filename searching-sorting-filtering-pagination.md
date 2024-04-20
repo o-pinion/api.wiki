@@ -53,3 +53,8 @@ When the dataset is too large, we divide the data set into smaller chunks, which
 ```typescript
 GET /companies?page=23 // get the list of companies on 23rd page.
 ```
+
+### Using infinite scroll
+```typescript
+GET /companies?limit=20&last_id=12345
+```
