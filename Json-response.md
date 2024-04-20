@@ -19,11 +19,11 @@ We try here to balance ease of use for consumers with commitment of stability fr
     }],
   },
 
-  // Any
+  // ApiError
   error?: {
+    _status: number,
     message?: string,
-    details?: string,
-    error?: error[]
+    details?: string
   }
 }
 ```
@@ -35,11 +35,11 @@ We try here to balance ease of use for consumers with commitment of stability fr
     /* attributes */
   }],
 
-  // Any
+  // ApiError
   error?: {
+    _status: number,
     message?: string,
-    details?: string,
-    error?: error[]
+    details?: string
   }
 }
 ```
