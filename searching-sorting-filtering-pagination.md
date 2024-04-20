@@ -29,13 +29,14 @@ GET /companies?category=banking&location=switzerland // filter the companies lis
 GET /companies?category=ne:banking // filter the companies list data with the company category which isn't Banking and where the location is India.
 ```
 
-Operators | Utilities
--- | --
-ne | Not equal to
-gt | Greater than
-ge | Greater than or equal to
-lt | Less than
-le | Less than or equal to
+| Operators | Utilities | 
+| -- | -- | 
+|    | Equal to |
+| ne | Not equal to |
+| gt | Greater than |
+| ge | Greater than or equal to |
+| lt | Less than |
+| le | Less than or equal to |
 
 ## Searching
 When searching the company name in companies list
