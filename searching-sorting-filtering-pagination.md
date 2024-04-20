@@ -1,4 +1,6 @@
-All of these actions are simply the query on one dataset. There will be no new set of APIs to handle these actions. We need to append the query params with the GET method API.
+All of these actions are simply the query on one dataset.  
+There will be no new set of APIs to handle these actions.  
+We need to append the query params with the GET method API.
 
 
 ## Sorting
