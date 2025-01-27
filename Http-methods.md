@@ -22,5 +22,5 @@ PUT /companies/3/employees/john // request the server to update, or create if do
 ## DELETE
 * **Removes** resources from the database or its instance
 ```javascript
-DELETE /companies/3/employees/john/ // will request the server to delete john resource from the employees
+DELETE /companies/3/employees/john // will request the server to delete john resource from the employees
 ```
