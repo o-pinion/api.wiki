@@ -16,11 +16,11 @@ POST /companies/3/employees // creates a new Employee of company 3.
 ## PUT
 * **Updates** resource or **creates** the resource, if it doesn't exist.
 ```javascript
-PUT /companies/3/employees/john // request the server to update, or create if doesn't exist
+PUT /companies/3/employees/4 // request the server to update, or create if doesn't exist
 ```
 
 ## DELETE
 * **Removes** resources from the database or its instance
 ```javascript
-DELETE /companies/3/employees/john // will request the server to delete john resource from the employees
+DELETE /companies/3/employees/4 // will request the server to delete john resource from the employees
 ```
