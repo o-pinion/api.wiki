@@ -55,6 +55,7 @@ GET /companies?page=23 // get the list of companies on 23rd page.
 ```
 
 ### Using infinite scroll
+#### Cursor bases
 ```typescript
-GET /companies?limit=20&last_id=12345
+GET /companies?limit=20&cursor=12345
 ```
