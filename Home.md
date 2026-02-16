@@ -15,6 +15,8 @@ _Inspired from the [@haldar.mahesh article](https://medium.com/@haldar.mahesh/re
 ### - [4xx : Client error](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#4xx--client-error)
 ### - [5xx : Server error](https://github.com/rbalet/api-opinionated/wiki/http-response-status-code#5xx--server-error)
 ----
+## [HTTP Error response](https://github.com/rbalet/api-opinionated/wiki/http-error-response)
+----
 ## [Json response](https://github.com/rbalet/api-opinionated/wiki/json-response)
 ### - [Response](https://github.com/rbalet/api-opinionated/wiki/json-response#response)
 ### - [Attributes](https://github.com/rbalet/api-opinionated/wiki/json-response#attributes)
